@@ -59,6 +59,7 @@
 * [**Cogmind**](http://www.gridsagegames.com/cogmind/), by Josh *Kyzrati* Ge.
 
 ## D
+* [**Dehemoon**](https://dehemoon.org), by Sadegh.
 
 * [**Domina**](http://www.dominagame.com/), by DolphinBarn.
 * [**Dust: An Elysian Tail**](http://www.noogy.com/main.html), by Dean Dodrill.
